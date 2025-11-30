@@ -11,3 +11,44 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+/* Navbar.css */
+.navbar { padding: .45rem 0; }
+
+/* Logo size */
+.brand-logo {
+  height: 34px;      /* tweak to match your logo visual size */
+  object-fit: contain;
+}
+
+/* Make links muted and spaced like the screenshot */
+.navbar .nav-link {
+  padding: .5rem 0.9rem;
+  font-size: 15px;
+  color: #6c6c6c;
+  transition: color .15s ease;
+}
+
+.navbar .nav-link.nav-link-muted:hover,
+.navbar .nav-link.nav-link-muted:focus {
+  color: #0b57d0; /* bluish hover similar to Zerodha */
+}
+
+/* Remove active background highlight on links */
+.navbar .nav-link.active {
+  background: transparent;
+  color: #6c6c6c;
+}
+
+/* subtle bottom border like your screenshot */
+.navbar.border-bottom {
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+
+/* Mobile: slightly larger tappable area */
+@media (max-width: 991px) {
+  .navbar .nav-link {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
