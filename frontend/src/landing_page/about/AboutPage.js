@@ -1,10 +1,13 @@
 import React from 'react';
+import HeroSection from '../about/Hero';
+import People from '../about/Team';
 
 function AboutPage() {
     return ( 
-        <div>
-            <h1>About Page</h1>
-        </div>
+        <>
+        <HeroSection />
+        <People />
+        </>
      );
 }
 
